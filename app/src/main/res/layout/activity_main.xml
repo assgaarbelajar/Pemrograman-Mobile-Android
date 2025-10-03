@@ -1,0 +1,48 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+
+  <ImageView
+      android:id="@+id/logo"
+      android:layout_width="100dp"
+      android:layout_height="100dp"
+      android:src="@drawable/ic_launcher_foreground"
+      android:layout_centerHorizontal="true"
+      android:layout_marginTop="120dp"/>
+
+
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Hello !"
+      android:textSize="28sp"
+      android:textStyle="bold"
+      android:textColor="@android:color/white"
+      android:layout_centerHorizontal="true"
+      android:layout_below="@id/logo"
+      android:layout_marginTop="30dp"/>
+
+
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Open Source Application"
+      android:textSize="16sp"
+      android:textColor="@android:color/white"
+      android:layout_centerHorizontal="true"
+      android:layout_below="@id/logo"
+      android:layout_marginTop="70dp"/>
+
+
+  <Button
+      android:id="@+id/btnGetStarted"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="GET STARTED"
+      android:layout_centerHorizontal="true"
+      android:layout_alignParentBottom="true"
+      android:layout_marginBottom="80dp"/>
+
+</RelativeLayout>
